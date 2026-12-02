@@ -3,15 +3,15 @@
 class TermConnector < Formula
   desc "Term's outbound connection from a machine to the relay"
   homepage "https://github.com/TermPlane/homebrew-tap"
-  version "0.33.2"
+  version "0.40.0"
   license "MIT"
 
   if Hardware::CPU.arm?
-    url "https://pkg.termplane.com/archives/term-connector/0.33.2/term-connector-0.33.2-darwin-aarch64.tar.gz"
-    sha256 "8524eb1140730c6e2fd572125b3fc95da66100a2e59d876e415a0415b2c9fd4a"
+    url "https://pkg.termplane.com/archives/term-connector/0.40.0/term-connector-0.40.0-darwin-aarch64.tar.gz"
+    sha256 "89e858e8ce137418fc50d8a5df4a15f7351af2c31c4623fb9e5ca1e31799cf5a"
   else
-    url "https://pkg.termplane.com/archives/term-connector/0.33.2/term-connector-0.33.2-darwin-x86_64.tar.gz"
-    sha256 "44ec3cee90026aacf49bd703f28c17e4740b49d522483bd6a054528ba71207ba"
+    url "https://pkg.termplane.com/archives/term-connector/0.40.0/term-connector-0.40.0-darwin-x86_64.tar.gz"
+    sha256 "db0e09a517d39dfea522a44f6b63bddd15e08036c78a12eb6aed7ee2a2b83706"
   end
 
   depends_on :macos
@@ -26,7 +26,7 @@ class TermConnector < Formula
   def caveats
     <<~EOS
       term-connector runs as a machine's relay connector under launchd,
-      bridging relay pairs to term-server's front on 127.0.0.1:7682. Set
+      bridging relay pairs to term-server's front on its backend socket. Set
       term-server up first (brew info term-server). Then enroll this
       machine, as root, writing its keys and settings beside term-server's:
         sudo #{opt_bin}/term-connector enroll --out-dir "/Library/Application Support/TermPlane" \\
