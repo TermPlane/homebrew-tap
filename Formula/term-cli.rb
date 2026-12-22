@@ -3,21 +3,21 @@
 class TermCli < Formula
   desc "Term's terminal client, from a local tty to a machine through the relay"
   homepage "https://github.com/TermPlane/homebrew-tap"
-  version "0.61.0"
+  version "0.61.1"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://pkg.termplane.com/archives/term-cli/0.61.0/term-0.61.0-darwin-aarch64.tar.gz"
-    sha256 "4f2518a55875075fbc6439dfb36ab5c62ee915f3ee9cde6530541d0496ce5661"
+    url "https://pkg.termplane.com/archives/term-cli/0.61.1/term-0.61.1-darwin-aarch64.tar.gz"
+    sha256 "35e3968a571fbaf9264a952bc727284f428d126ea106fb651491c821bdaf0e0a"
   elsif OS.mac?
-    url "https://pkg.termplane.com/archives/term-cli/0.61.0/term-0.61.0-darwin-x86_64.tar.gz"
-    sha256 "91de769256acf83e6d213bb9bd5e564b44e03dc9d693c56f26be935268e95d42"
+    url "https://pkg.termplane.com/archives/term-cli/0.61.1/term-0.61.1-darwin-x86_64.tar.gz"
+    sha256 "05dc32751c1d27616be5b3450a61ff505ba953236e0bc4ae3ca60d71426a1541"
   elsif Hardware::CPU.arm?
-    url "https://pkg.termplane.com/archives/term-cli/0.61.0/term-0.61.0-linux-aarch64.tar.gz"
-    sha256 "b70c14eaa9f28091a19543ecd6b7c64b56a6413a88491ec3a9cf1a58135b65b8"
+    url "https://pkg.termplane.com/archives/term-cli/0.61.1/term-0.61.1-linux-aarch64.tar.gz"
+    sha256 "16bdc17a1da4a46cc806ee34e9436c5b507c559995febfb11e72856f66b0f189"
   else
-    url "https://pkg.termplane.com/archives/term-cli/0.61.0/term-0.61.0-linux-x86_64.tar.gz"
-    sha256 "a443d88986f3820d632f5f720899f94b290f46e4593f84d6c230d43a5e5abb6e"
+    url "https://pkg.termplane.com/archives/term-cli/0.61.1/term-0.61.1-linux-x86_64.tar.gz"
+    sha256 "6f164797e0977d94534ce49a617f5c0e11714ab0002e1015985bbc84303a353f"
   end
 
   def install
