@@ -3,15 +3,15 @@
 class TermConnector < Formula
   desc "Term's outbound connection from a machine to the relay"
   homepage "https://github.com/TermPlane/homebrew-tap"
-  version "0.60.0"
+  version "0.60.1"
   license "MIT"
 
   if Hardware::CPU.arm?
-    url "https://pkg.termplane.com/archives/term-connector/0.60.0/term-connector-0.60.0-darwin-aarch64.tar.gz"
-    sha256 "5c8c8c9d091d38668a9e52da227fd2d8c789d9082b9839c9415475a165a55ab8"
+    url "https://pkg.termplane.com/archives/term-connector/0.60.1/term-connector-0.60.1-darwin-aarch64.tar.gz"
+    sha256 "d2dd5543874e745b8d75108eb32d11eb47e633383fb79c9cc523ea2b93a60269"
   else
-    url "https://pkg.termplane.com/archives/term-connector/0.60.0/term-connector-0.60.0-darwin-x86_64.tar.gz"
-    sha256 "2fca6a63068ef53c9756619ea070f3f2b065cbb9f3120928ad925a1966fd32a4"
+    url "https://pkg.termplane.com/archives/term-connector/0.60.1/term-connector-0.60.1-darwin-x86_64.tar.gz"
+    sha256 "28f5d289b1befa3ebbb1d443d3d139d81b80ac88e8eb3296d5bcaa0e09271081"
   end
 
   depends_on :macos
