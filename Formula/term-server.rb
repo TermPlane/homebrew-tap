@@ -3,15 +3,15 @@
 class TermServer < Formula
   desc "Term's PTY and WebSocket backend"
   homepage "https://github.com/TermPlane/homebrew-tap"
-  version "0.38.3"
+  version "0.38.4"
   license "MIT"
 
   if Hardware::CPU.arm?
-    url "https://pkg.termplane.com/archives/term-server/0.38.3/term-server-0.38.3-darwin-aarch64.tar.gz"
-    sha256 "a516ab2590f1f24b07d6f0fba85679c9b78a58e2afdce5195928ae1e9adb63d2"
+    url "https://pkg.termplane.com/archives/term-server/0.38.4/term-server-0.38.4-darwin-aarch64.tar.gz"
+    sha256 "ab2545099d2dc6fe2c3b9c2d570a3be3d5d750261fdca2511614ebf54caacf4a"
   else
-    url "https://pkg.termplane.com/archives/term-server/0.38.3/term-server-0.38.3-darwin-x86_64.tar.gz"
-    sha256 "16734e3b2cc30d66445fbdb674f70f4d6c76ab1b8be99c768aad5b6477e95558"
+    url "https://pkg.termplane.com/archives/term-server/0.38.4/term-server-0.38.4-darwin-x86_64.tar.gz"
+    sha256 "081ece3f13275ed852bdc8348a97043911eb3af8545649f6d356b1aaaa74814b"
   end
 
   depends_on :macos
